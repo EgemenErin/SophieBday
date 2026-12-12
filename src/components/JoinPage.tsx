@@ -293,7 +293,10 @@ export const JoinPage: React.FC = () => {
             className="mini-pride-ribbon"
           />
         </div>
-        <h2 className="panel-title">Sophie’s Emergency Alert Network</h2>
+        <h2 className="panel-title">
+          <img src="/retro/skull.gif" alt="" className="inline-skull" aria-hidden="true" />{' '}
+          Sophie’s Emergency Alert Network
+        </h2>
         <p className="panel-desc">
           Receive official <strong className="text-amber">☢️ ALERT RCB</strong>{' '}
           dispatches whenever Sophie is dangerously bored or issuing an urgent hangout

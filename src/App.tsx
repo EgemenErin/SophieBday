@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+﻿import React, { useEffect, useState } from 'react';
 import { SenderPage } from './components/SenderPage';
 import { JoinPage } from './components/JoinPage';
 import { SetupPage } from './components/SetupPage';
@@ -41,34 +41,10 @@ export const App: React.FC = () => {
         />
       </div>
 
-      {/* Top Emergency Marquee Ticker */}
-      <div className="top-ticker" aria-hidden="true">
-        <div className="ticker-track">
-          <span>
-            ☢️ *** WELCOME TO SOPHIE&apos;S CYBER-EMERGENCY PORTAL (EST. 2003) *** RZĄDOWE
-            CENTRUM SOPHIE • STAY ALERT • DO NOT LEAVE YOUR HOUSE!! ☢️{' '}
-          </span>
-          <span>
-            ☢️ *** WELCOME TO SOPHIE&apos;S CYBER-EMERGENCY PORTAL (EST. 2003) *** RZĄDOWE
-            CENTRUM SOPHIE • STAY ALERT • DO NOT LEAVE YOUR HOUSE!! ☢️{' '}
-          </span>
-        </div>
-      </div>
-
       <main className="container">
         {/* Y2K Blinkie / Top Shrine Banner */}
         <div className="y2k-top-shrine" aria-hidden="true">
-          <img
-            src="/retro/pyramid-eye.png"
-            alt=""
-            className="retro-pixel sprite-pyramid"
-          />
-          <span className="y2k-blink-tag">★ xX_SOPHIE_ALERT_RCB_Xx ★</span>
-          <img
-            src="/retro/eyeball.png"
-            alt=""
-            className="retro-pixel sprite-eyeball"
-          />
+          <img src="/retro/wizard.gif" alt="" className="sprite-wizard" />
         </div>
 
         {/* Masthead */}
@@ -84,19 +60,12 @@ export const App: React.FC = () => {
 
           <div className="masthead-inner">
             <div className="brand-badge" aria-hidden="true">
-              <span className="trefoil">☢️</span>
+              <img src="/retro/skull.gif" alt="" className="brand-skull" />
             </div>
             <div className="brand-copy">
               <div className="brand-kicker">GOV-SOPHIE // FREQ 108.4 FM</div>
               <h1 className="brand-title">ALERT RCB</h1>
               <p className="brand-sub">{subtitle}</p>
-            </div>
-            <div className="angel-guardian" aria-hidden="true">
-              <img
-                src="/retro/goth-angel.png"
-                alt=""
-                className="retro-pixel sprite-angel"
-              />
             </div>
           </div>
         </header>
@@ -108,50 +77,6 @@ export const App: React.FC = () => {
 
         {/* Classic Early-2000s Webring, 88x31 Badges & Hit Counter Footer */}
         <footer className="y2k-footer">
-          <div className="y2k-divider">
-            <img
-              src="/retro/pyramid-eye.png"
-              alt=""
-              className="retro-pixel sprite-pyramid-sm"
-            />
-            <span>~*~ SOPHIE&apos;S OFFICIAL WEBRING ~*~</span>
-            <img
-              src="/retro/pyramid-eye.png"
-              alt=""
-              className="retro-pixel sprite-pyramid-sm"
-            />
-          </div>
-
-          {/* 88x31 Retro Web Badges */}
-          <div className="badges-88x31">
-            <div className="web-badge badge-flag" title="Sophie Pride">
-              <img
-                src="/retro/lesbian-flag.webp"
-                alt="Lesbian pride flag"
-                className="flag-badge-img"
-              />
-              <span className="badge-overlay-text">SOPHIE HQ</span>
-            </div>
-
-            <div className="web-badge badge-hazard">
-              <span className="badge-big">☢️ RCB</span>
-              <span className="badge-sub">CERTIFIED</span>
-            </div>
-
-            <div className="web-badge badge-eye">
-              <img
-                src="/retro/eyeball.png"
-                alt=""
-                className="retro-pixel badge-eye-icon"
-              />
-              <span>WATCHING U</span>
-            </div>
-
-            <div className="web-badge badge-netscape">
-              <span className="badge-sub">BEST VIEWED</span>
-              <span className="badge-big">SAFARI 16+</span>
-            </div>
-          </div>
 
           {/* Y2K Visitor Hit Counter */}
           <div className="hit-counter-row">
@@ -166,12 +91,6 @@ export const App: React.FC = () => {
               <span>9</span>
             </div>
           </div>
-
-          <div className="site-footer-meta">
-            <span>© 2003–2026 xX_SOPHIE_Xx</span>
-            <span>•</span>
-            <span>VAPID ENCRYPTED</span>
-          </div>
         </footer>
       </main>
 
@@ -184,3 +103,4 @@ export const App: React.FC = () => {
 };
 
 export default App;
+

@@ -146,11 +146,6 @@ export const SenderPage: React.FC = () => {
             className="retro-pixel sprite-pyramid"
           />
           <img
-            src="/retro/goth-angel.png"
-            alt=""
-            className="retro-pixel sprite-angel-lg"
-          />
-          <img
             src="/retro/eyeball.png"
             alt=""
             className="retro-pixel sprite-eyeball"

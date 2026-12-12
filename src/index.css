@@ -102,43 +102,11 @@ body {
   }
 }
 
-/* Top Emergency Marquee Ticker */
-.top-ticker {
-  background: linear-gradient(90deg, #ffb800, #ff7b00, #ffb800);
-  color: #090604;
-  font-family: var(--font-pixel);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  overflow: hidden;
-  white-space: nowrap;
-  padding: 0.36rem 0;
-  padding-top: calc(0.36rem + env(safe-area-inset-top, 0px));
-  border-bottom: 2px ridge #ffe07d;
-  box-shadow: 0 2px 12px rgba(255, 140, 0, 0.35);
-  position: relative;
-  z-index: 10;
-}
-
-.ticker-track {
-  display: inline-block;
-  animation: ticker-scroll 24s linear infinite;
-}
-
-@keyframes ticker-scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
 .container {
   width: 100%;
   max-width: 486px;
   margin: 0 auto;
-  padding: 0.75rem 1rem 1.25rem;
+  padding: calc(0.75rem + env(safe-area-inset-top, 0px)) 1rem 1.25rem;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -285,16 +253,28 @@ body {
 }
 
 .brand-badge {
-  width: 50px;
-  height: 50px;
-  border-radius: 6px;
-  background: radial-gradient(circle, rgba(255, 184, 0, 0.26), rgba(255, 36, 20, 0.2));
-  border: 2px inset var(--amber);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 0 16px rgba(255, 184, 0, 0.25);
+}
+
+.brand-skull {
+  height: 62px;
+  width: auto;
+  display: block;
+}
+
+.inline-skull {
+  height: 1.5em;
+  width: auto;
+  vertical-align: -0.3em;
+}
+
+.sprite-wizard {
+  height: 120px;
+  width: auto;
+  display: block;
 }
 
 .trefoil {
@@ -701,7 +681,9 @@ body {
 }
 
 .btn-siren {
-  background: linear-gradient(180deg, #ff3d2e 0%, #c81000 100%);
+  background: #000 url('/retro/button1.jpg') no-repeat left center;
+  background-size: auto 100%;
+  min-height: 52px;
   color: #ffffff;
   border: 2.5px outset #ff8e85;
   box-shadow:
@@ -1345,41 +1327,15 @@ body {
   );
 }
 
+/* Animated flame.gif tiled side by side; stays in place (the GIF itself animates) */
 .bottom-flames-bar {
   position: absolute;
-  left: -400px;
-  right: -400px;
+  left: 0;
+  right: 0;
   bottom: 0;
   height: 52px;
-  background-image: url('/retro/flames.png');
+  background-image: url('/retro/flame.gif');
   background-repeat: repeat-x;
-  background-position: bottom left;
+  background-position: bottom center;
   background-size: auto 52px;
-  image-rendering: pixelated;
-  mix-blend-mode: screen;
-  transform-origin: bottom center;
-  animation:
-    flames-drift 7s linear infinite,
-    flames-flicker 0.42s ease-in-out infinite alternate;
-}
-
-@keyframes flames-drift {
-  0% {
-    transform: translateX(0) scaleY(1);
-  }
-  50% {
-    transform: translateX(200px) scaleY(1.07);
-  }
-  100% {
-    transform: translateX(400px) scaleY(1);
-  }
-}
-
-@keyframes flames-flicker {
-  0% {
-    filter: brightness(1) saturate(1.05);
-  }
-  100% {
-    filter: brightness(1.22) saturate(1.25) drop-shadow(0 -3px 10px rgba(255, 95, 0, 0.6));
-  }
 }
