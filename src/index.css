@@ -1,5 +1,5 @@
-:root {
-  --bg-obsidian: #070506;
+﻿:root {
+  --bg-obsidian: #000000;
   --bg-panel: #130f0c;
   --bg-panel-elevated: #1c1612;
   --border-muted: rgba(255, 184, 0, 0.32);
@@ -40,26 +40,9 @@ body {
   cursor: crosshair;
 }
 
-/* Classic 2000s Cyber-Goth Starry Grid + CRT Scanline Atmosphere */
+/* Pure black page background */
 body {
-  background-image:
-    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.35) 1px, transparent 1.5px),
-    radial-gradient(circle at 76% 24%, rgba(255, 184, 0, 0.45) 1px, transparent 1.5px),
-    radial-gradient(circle at 42% 68%, rgba(255, 60, 40, 0.4) 1px, transparent 1.5px),
-    radial-gradient(circle at 88% 80%, rgba(255, 255, 255, 0.3) 1px, transparent 1.5px),
-    radial-gradient(circle at 50% -5%, rgba(255, 36, 20, 0.24), transparent 52%),
-    radial-gradient(circle at 50% 100%, rgba(255, 110, 0, 0.25), transparent 40%),
-    linear-gradient(rgba(255, 184, 0, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 184, 0, 0.03) 1px, transparent 1px);
-  background-size:
-    190px 190px,
-    230px 230px,
-    270px 270px,
-    210px 210px,
-    100% 100%,
-    100% 100%,
-    28px 28px,
-    28px 28px;
+  background: #000;
 }
 
 .retro-pixel {
@@ -260,7 +243,7 @@ body {
 }
 
 .brand-skull {
-  height: 62px;
+  height: 66px;
   width: auto;
   display: block;
 }
@@ -1315,27 +1298,23 @@ body {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 54px;
+  height: 48px;
   pointer-events: none;
   z-index: 30;
   overflow: hidden;
-  background: linear-gradient(
-    0deg,
-    rgba(0, 0, 0, 0.92) 0%,
-    rgba(255, 60, 0, 0.14) 55%,
-    transparent 100%
-  );
+  background: #000;
 }
 
-/* Animated flame.gif tiled side by side; stays in place (the GIF itself animates) */
+/* Animated flame14.gif (400x48) tiled side by side; stays in place (the GIF itself animates) */
 .bottom-flames-bar {
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
-  height: 52px;
-  background-image: url('/retro/flame.gif');
+  height: 48px;
+  background-image: url('/retro/flame14.gif');
   background-repeat: repeat-x;
   background-position: bottom center;
-  background-size: auto 52px;
+  background-size: auto 48px;
 }
+

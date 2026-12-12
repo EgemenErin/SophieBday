@@ -60,7 +60,7 @@ export const App: React.FC = () => {
 
           <div className="masthead-inner">
             <div className="brand-badge" aria-hidden="true">
-              <img src="/retro/skull.gif" alt="" className="brand-skull" />
+              <img src="/retro/flame2.gif" alt="" className="brand-skull" />
             </div>
             <div className="brand-copy">
               <div className="brand-kicker">GOV-SOPHIE // FREQ 108.4 FM</div>
