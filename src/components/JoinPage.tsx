@@ -286,13 +286,6 @@ export const JoinPage: React.FC = () => {
           </button>
         </div>
 
-        <div className="y2k-card-strip" aria-hidden="true">
-          <img
-            src="/retro/lesbian-flag.webp"
-            alt=""
-            className="mini-pride-ribbon"
-          />
-        </div>
         <h2 className="panel-title">
           <img src="/retro/skull.gif" alt="" className="inline-skull" aria-hidden="true" />{' '}
           Sophie’s Emergency Alert Network
